@@ -5,5 +5,6 @@ Many of us in the language design community are convinced that this is totally b
 ## What others have to say
 Here, I'll gather what people have written in response to questions like "why FP?" and "why typed FP?".
 
+ * https://purelyfunctional.tv/article/why-functional-programming/
  * https://www.quora.com/How-can-I-show-or-explain-some-practical-advantages-of-functional-programming-to-someone-whos-worked-as-a-developer-20-years-ago/answer/Bartosz-Milewski?share=6e00e3d1
 
